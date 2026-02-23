@@ -1,0 +1,15 @@
+{
+  "name": "product-solutions-hub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "产品解决方案展示平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
